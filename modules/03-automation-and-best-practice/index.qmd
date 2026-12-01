@@ -1,5 +1,6 @@
 ---
 title: "Module Overview"
+module: "Module 3: Automation and Best Practices"
 description: "Automate building, testing and publishing with GitHub Actions, and apply good practice for FAIR research software"
 listing:
   id: module-pages

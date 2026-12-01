@@ -1,5 +1,6 @@
 ---
 title: "Module Overview"
+module: "Module 2: Building and Publishing Containers"
 description: "Build reproducible container images and publish them to a registry"
 listing:
   id: module-pages
