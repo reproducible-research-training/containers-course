@@ -4,13 +4,12 @@ description: "Containers for Reproducible Research"
 listing:
   id: course-modules
   contents: "modules/*/index.qmd"
-  sort: "module"
+  sort: "order"
   type: table
   fields: [module, description]
   field-display-names:
     module: "Module"
   field-links: [module]
-  sort: "order"
 ---
 
 ## Course overview
