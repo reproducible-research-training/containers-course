@@ -1,6 +1,7 @@
 ---
 title: "Module Overview"
 module: "Prerequisites"
+order: 0
 description: "What you need in order to follow this course"
 listing:
   id: module-pages
