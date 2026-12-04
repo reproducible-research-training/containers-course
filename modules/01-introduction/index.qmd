@@ -1,7 +1,7 @@
 ---
 title: "Module Overview"
 module: "Module 1: Introduction to Containers"
-order: 1
+order: 2
 description: "What problems containers address and everything you need to know to start using them"
 listing:
   id: module-pages
